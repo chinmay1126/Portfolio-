@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHINMAY MUNJ — Data Analyst &amp; AI/ML Portfolio</title>
+  <meta
+    name="description"
+    content="Counter-Strike 2 inspired developer portfolio for Chinmay Munj — Data Analyst and AI & Machine Learning Enthusiast."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#hero">Skip to main content</a>
+
+  <!-- CS2 Main Menu Top Bar -->
+  <header class="cs2-topbar" id="topbar">
+    <div class="cs2-topbar__inner">
+      <a href="#hero" class="cs2-wordmark" aria-label="Chinmay Munj Home">
+        <span class="cs2-wordmark__dot" aria-hidden="true"></span>
+        <span>CHINMAY MUNJ</span>
+      </a>
+
+      <nav class="cs2-nav" id="primary-nav" aria-label="Primary Navigation">
+        <a href="#hero" class="cs2-nav__link is-active" data-section="hero">HOME</a>
+        <a href="#projects" class="cs2-nav__link" data-section="projects">PROJECTS</a>
+        <a href="#inventory" class="cs2-nav__link" data-section="inventory">INVENTORY</a>
+        <a href="#about" class="cs2-nav__link" data-section="about">ABOUT</a>
+        <a href="#experience" class="cs2-nav__link" data-section="experience">EXPERIENCE</a>
+        <a href="#certificates" class="cs2-nav__link" data-section="certificates">MEDALS</a>
+        <a href="#contact" class="cs2-nav__link" data-section="contact">CONTACT</a>
+      </nav>
+
+      <div class="cs2-topbar__actions">
+        <span class="cs2-status-pill" title="Career Availability">
+          <span class="cs2-status-pill__pulse" aria-hidden="true"></span>
+          <span class="cs2-status-pill__text">OPEN TO INTERNSHIPS</span>
+        </span>
+        <button
+          type="button"
+          class="cs2-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="cs2-mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#hero" class="cs2-mobile-drawer__link" data-section="hero">HOME</a>
+      <a href="#projects" class="cs2-mobile-drawer__link" data-section="projects">PROJECTS</a>
+      <a href="#inventory" class="cs2-mobile-drawer__link" data-section="inventory">INVENTORY</a>
+      <a href="#about" class="cs2-mobile-drawer__link" data-section="about">ABOUT</a>
+      <a href="#experience" class="cs2-mobile-drawer__link" data-section="experience">EXPERIENCE</a>
+      <a href="#certificates" class="cs2-mobile-drawer__link" data-section="certificates">MEDALS</a>
+      <a href="#contact" class="cs2-mobile-drawer__link" data-section="contact">CONTACT</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         HERO: CS2 MAIN MENU + 3D AGENT & WEAPON CASE SHOWCASE
+         ========================================================= -->
+    <section class="hero-section" id="hero" aria-label="Main Menu Agent Showcase">
+      <div class="hero-bg-layer" aria-hidden="true"></div>
+      <video
+        class="hero-bg-video"
+        id="hero-bg-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="metadata"
+        poster="Chinmay_Munj_CS2_Portfolio_Assets/assets/cs2-references/maps/mirage-a-site-environment.webp"
+        aria-hidden="true"
+      >
+        <source src="assets/video/cs2-montage.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <!-- 3D WebGL Canvas -->
+      <div class="hero-canvas-wrap" id="hero-canvas-wrap">
+        <canvas id="hero-3d-canvas" aria-label="Interactive 3D SAS Blue Tactical Agent Showcase"></canvas>
+        <div class="hero-loading-overlay" id="hero-loading-overlay" aria-live="polite">
+          <div class="hero-loading-box">
+            <span class="mono-label">INITIALIZING SAS AGENT SHOWCASE</span>
+            <div class="hero-loading-bar">
+              <div class="hero-loading-bar__fill" id="hero-loading-fill"></div>
+            </div>
+            <span class="mono-label" id="hero-loading-pct">0%</span>
+          </div>
+        </div>
+        <div class="hero-webgl-fallback" id="hero-webgl-fallback" hidden>
+          <div class="hero-fallback-card">
+            <img
+              src="Chinmay_Munj_CS2_Portfolio_Assets/assets/cs2-references/agents/agent-reference-01.webp"
+              alt="Tactical Agent Showcase Fallback"
+            />
+            <p class="mono-label">3D HARDWARE ACCELERATION UNAVAILABLE — STATIC SHOWCASE ACTIVE</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle HUD Overlay -->
+      <div class="hero-hud">
+        <!-- Left Operator Card -->
+        <div class="hero-panel hero-panel--left">
+          <div class="hud-eyebrow">
+            <span class="hud-tag">PLAYER PROFILE // ACTIVE</span>
+            <span class="hud-tag hud-tag--accent">OPEN TO INTERNSHIPS &amp; OPPORTUNITIES</span>
+          </div>
+          <h1 class="hero-title">CHINMAY MUNJ</h1>
+          <p class="hero-subtitle">DATA ANALYST // AI &amp; MACHINE LEARNING ENTHUSIAST</p>
+          <p class="hero-bio">
+            AI &amp; Data Science undergraduate transforming complex data into practical,
+            real-world solutions — from fraud detection pipelines and Power BI semantic
+            models to full-stack applications.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#projects" class="cs2-btn cs2-btn--primary">VIEW PROJECTS</a>
+            <a href="#about" class="cs2-btn cs2-btn--secondary">ABOUT ME</a>
+            <a href="#contact" class="cs2-btn cs2-btn--ghost">CONTACT</a>
+          </div>
+        </div>
+
+        <!-- Bottom-Center Agent Control Bar -->
+        <div class="hero-agent-controls" role="region" aria-label="3D Showcase Controls">
+          <span class="mono-label">DRAG TO ROTATE AGENT</span>
+          <span class="hud-divider" aria-hidden="true"></span>
+          <button type="button" class="hud-mini-btn" id="reset-agent-view">RESET VIEW</button>
+          <button type="button" class="hud-mini-btn" id="toggle-auto-rotate" aria-pressed="false">
+            AUTO-ROTATE: OFF
+          </button>
+        </div>
+
+        <!-- Right Interactive Loadout & Collectible Selector -->
+        <aside class="hero-panel hero-panel--right" aria-label="Interactive 3D Loadout">
+          <div class="case-trigger-card" id="hero-loadout-card">
+            <div class="case-trigger-card__header">
+              <span class="mono-label" id="hero-loadout-cat">OPERATIVE // HERO SHOWCASE</span>
+              <span class="case-rarity-bar" aria-hidden="true"></span>
+            </div>
+            <h2 class="case-trigger-card__title" id="hero-loadout-title">SAS AGENT — PLAYER PROFILE</h2>
+            <p class="case-trigger-card__desc" id="hero-loadout-desc">
+              Represents Chinmay Munj, the developer behind this portfolio — focused on Data
+              Analytics, Artificial Intelligence, and Machine Learning.
+            </p>
+            <div class="case-trigger-card__actions">
+              <button type="button" class="cs2-btn cs2-btn--primary cs2-btn--sm" id="inspect-selected-loadout">
+                INSPECT IN 3D
+              </button>
+              <a href="#projects" class="cs2-btn cs2-btn--secondary cs2-btn--sm">
+                MAP POOL
+              </a>
+            </div>
+          </div>
+
+          <div class="quick-inspect-strip" aria-label="3D Collectibles Loadout">
+            <span class="mono-label">SELECT 3D COLLECTIBLE</span>
+            <div class="quick-inspect-buttons" id="hero-loadout-selector">
+              <button type="button" class="quick-item-chip is-active" data-loadout-item="sas-agent">SAS Agent</button>
+              <button type="button" class="quick-item-chip" data-loadout-item="defuse-kit">Defuse Kit</button>
+              <button type="button" class="quick-item-chip" data-loadout-item="c4-device">Objective C4</button>
+              <button type="button" class="quick-item-chip" data-loadout-item="karambit">Karambit</button>
+              <button type="button" class="quick-item-chip" data-loadout-item="coin">Gold Coin</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS: CS2 MAP-SELECTION INTERFACE
+         ========================================================= -->
+    <section class="section section--maps" id="projects" aria-labelledby="projects-heading">
+      <div class="section-container">
+        <header class="section-header">
+          <div class="section-header__meta">
+            <span class="hud-eyebrow-text">MISSION SELECT // ACTIVE DUTY</span>
+            <h2 class="section-title" id="projects-heading">PROJECTS &amp; OPERATIONS</h2>
+          </div>
+          <p class="section-lead">
+            Select a mission card to inspect architecture, screenshots, and source repositories.
+          </p>
+        </header>
+
+        <div class="map-grid" id="projects-grid" role="list">
+          <!-- Populated dynamically by js/data.js + js/app.js -->
+        </div>
+
+        <!-- Selected Map / Project Inspection Panel -->
+        <div class="project-inspector" id="project-inspector" aria-live="polite">
+          <!-- Populated dynamically when a project card is selected -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SKILLS: CS2 INVENTORY & LOADOUT GRID
+         ========================================================= -->
+    <section class="section section--inventory" id="inventory" aria-labelledby="inventory-heading">
+      <div class="mirage-blueprint-layer" aria-hidden="true">
+        <span class="tactical-marker tactical-marker--a" title="A-Site Sector">A</span>
+        <span class="tactical-marker tactical-marker--mid" title="Mid Sector">MID</span>
+        <span class="tactical-marker tactical-marker--b" title="B-Site Sector">B</span>
+      </div>
+      <div class="section-container">
+        <header class="section-header">
+          <div class="section-header__meta">
+            <span class="hud-eyebrow-text">INVENTORY // LOADOUT</span>
+            <h2 class="section-title" id="inventory-heading">TECHNICAL ARSENAL</h2>
+          </div>
+          <p class="section-lead">
+            Filter by category and select any slot to inspect its practical application.
+          </p>
+        </header>
+
+        <div class="inventory-toolbar">
+          <div class="inventory-tabs" id="inventory-tabs" role="tablist" aria-label="Skill Categories">
+            <!-- Populated dynamically -->
+          </div>
+          <div class="inventory-count mono-label" id="inventory-count">46 ITEMS</div>
+        </div>
+
+        <div class="inventory-layout">
+          <div class="inventory-grid" id="inventory-grid" role="list">
+            <!-- Populated dynamically -->
+          </div>
+
+          <aside class="inventory-inspector-panel" id="inventory-inspector" aria-live="polite">
+            <span class="mono-label">ITEM INSPECTION</span>
+            <h3 class="inventory-inspector__title" id="inv-inspect-title">Select an inventory item</h3>
+            <p class="inventory-inspector__cat" id="inv-inspect-cat">CATEGORY</p>
+            <p class="inventory-inspector__desc" id="inv-inspect-desc">
+              Click or focus any skill slot in the loadout grid to view details and context.
+            </p>
+            <div class="inventory-inspector__meta" id="inv-inspect-meta"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT: AGENT SHOWCASE / PLAYER DOSSIER
+         ========================================================= -->
+    <section class="section section--dossier" id="about" aria-labelledby="about-heading">
+      <div class="section-container">
+        <header class="section-header">
+          <div class="section-header__meta">
+            <span class="hud-eyebrow-text">AGENT DOSSIER // PROFILE</span>
+            <h2 class="section-title" id="about-heading">ABOUT CHINMAY MUNJ</h2>
+          </div>
+          <span class="hud-tag hud-tag--accent">OPEN TO INTERNSHIPS &amp; OPPORTUNITIES</span>
+        </header>
+
+        <div class="dossier-grid">
+          <div class="dossier-photo-frame">
+            <div class="dossier-photo-frame__inner">
+              <img
+                src="Chinmay_Munj_CS2_Portfolio_Assets/assets/profile/chinmay-munj-profile-photo.webp"
+                alt="Chinmay Munj standing at Mirage A-site style sunlit stone courtyard"
+                loading="lazy"
+              />
+              <div class="dossier-photo-caption">
+                <span class="mono-label">CHINMAY MUNJ</span>
+                <span class="mono-label">DATA ANALYST // AI &amp; ML</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dossier-content">
+            <div class="dossier-intro">
+              <p class="dossier-greeting">Hi, I'm Chinmay 👋</p>
+              <p>
+                I'm an AI &amp; Data Science undergraduate passionate about building intelligent
+                solutions, exploring data, and turning complex problems into meaningful insights.
+              </p>
+              <p>
+                I enjoy working at the intersection of Data Science, Machine Learning, and
+                Development, where I transform ideas into practical, real-world projects. From
+                developing fraud detection systems to building interactive data-driven applications,
+                I love experimenting with technology and continuously pushing my boundaries.
+              </p>
+              <p>
+                Currently, I'm strengthening my skills in Python, Machine Learning, SQL, Power BI,
+                and Web Development while exploring opportunities to grow as a Data Analyst and
+                AI/ML enthusiast.
+              </p>
+              <p>
+                I believe in learning by building, solving problems through innovation, and creating
+                things that make an impact.
+              </p>
+            </div>
+
+            <div class="dossier-specs">
+              <div class="spec-tile">
+                <span class="mono-label">PRIMARY FOCUS</span>
+                <strong>Data Analyst</strong>
+              </div>
+              <div class="spec-tile">
+                <span class="mono-label">SECONDARY FOCUS</span>
+                <strong>AI &amp; Machine Learning Enthusiast</strong>
+              </div>
+              <div class="spec-tile">
+                <span class="mono-label">CAREER TARGETS</span>
+                <strong>Data Analyst Internships, Entry-Level Roles &amp; AI/ML Internships</strong>
+              </div>
+              <div class="spec-tile">
+                <span class="mono-label">DEGREE PROGRAM</span>
+                <strong>B.E. AI &amp; Data Science — SPPU (CGPA 8.36)</strong>
+              </div>
+            </div>
+
+            <div class="dossier-actions">
+              <a href="#contact" class="cs2-btn cs2-btn--primary">INITIATE CONTACT</a>
+              <a
+                href="https://github.com/chinmay1126"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cs2-btn cs2-btn--secondary"
+              >
+                GITHUB PROFILE
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EXPERIENCE & EDUCATION: MATCH SCOREBOARD & HISTORY
+         ========================================================= -->
+    <section class="section section--scoreboard" id="experience" aria-labelledby="experience-heading">
+      <div class="section-container">
+        <header class="section-header">
+          <div class="section-header__meta">
+            <span class="hud-eyebrow-text">OPERATIONS HISTORY // SCOREBOARD</span>
+            <h2 class="section-title" id="experience-heading">EXPERIENCE &amp; EDUCATION</h2>
+          </div>
+          <p class="section-lead">
+            Verified open-source leadership, contribution record, and academic background.
+          </p>
+        </header>
+
+        <!-- CS2 Scoreboard-Inspired Experience Table -->
+        <div class="scoreboard-panel">
+          <div class="scoreboard-panel__header">
+            <span class="mono-label">OPEN SOURCE OPERATIONS LOG</span>
+            <span class="mono-label">VERIFIED TIMELINE</span>
+          </div>
+
+          <div class="scoreboard-rows">
+            <article class="scoreboard-row">
+              <div class="scoreboard-row__main">
+                <div class="scoreboard-row__badge">ADMIN</div>
+                <div>
+                  <h3 class="scoreboard-row__role">Open Source Project Admin</h3>
+                  <p class="scoreboard-row__org">Elite Coders Summer of Code (ECSoC'26)</p>
+                </div>
+              </div>
+              <div class="scoreboard-row__period mono-label">JUNE 2026 – OCTOBER 2026</div>
+              <div class="scoreboard-row__recognition">
+                <span class="recognition-pill">Top 20 of 13,000+ Participants</span>
+              </div>
+              <ul class="scoreboard-row__details">
+                <li>
+                  Collaborated with distributed development teams using Git and GitHub in an
+                  Agile-style contribution workflow.
+                </li>
+                <li>
+                  Improved code quality through structured refactoring, modular implementation,
+                  and issue resolution.
+                </li>
+                <li>
+                  Participated in pull requests, code reviews, and documentation while following
+                  project coding standards.
+                </li>
+              </ul>
+            </article>
+
+            <article class="scoreboard-row">
+              <div class="scoreboard-row__main">
+                <div class="scoreboard-row__badge scoreboard-row__badge--blue">RANK #7</div>
+                <div>
+                  <h3 class="scoreboard-row__role">Open Source Contributor</h3>
+                  <p class="scoreboard-row__org">Nexus Spring of Code (NSOC'26)</p>
+                </div>
+              </div>
+              <div class="scoreboard-row__period mono-label">APRIL 2026 – JUNE 2026</div>
+              <div class="scoreboard-row__recognition">
+                <span class="recognition-pill recognition-pill--blue">Ranked 7th Among Contributors</span>
+              </div>
+              <ul class="scoreboard-row__details">
+                <li>Ranked 7th among contributors in Nexus Spring of Code (NSOC'26).</li>
+                <li>
+                  Contributed to community-driven repositories by implementing features and
+                  maintaining clean, readable code.
+                </li>
+                <li>
+                  Collaborated with mentors and contributors while gaining practical experience
+                  with version control, documentation, and issue tracking.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <!-- Education Panel -->
+        <div class="education-panel" id="education">
+          <div class="education-panel__header">
+            <span class="mono-label">ACADEMIC RECORD // DOSSIER</span>
+            <span class="mono-label">SEPTEMBER 2024 – JULY 2028</span>
+          </div>
+          <div class="education-panel__body">
+            <div>
+              <h3 class="education-panel__institution">Savitribai Phule Pune University (SPPU)</h3>
+              <p class="education-panel__program">
+                Bachelor of Engineering in Artificial Intelligence and Data Science
+              </p>
+            </div>
+            <div class="education-panel__gpa">
+              <span class="mono-label">CUMULATIVE GPA</span>
+              <strong>8.36</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CERTIFICATES & ACHIEVEMENTS: INVENTORY COLLECTIBLES
+         ========================================================= -->
+    <section class="section section--medals" id="certificates" aria-labelledby="certificates-heading">
+      <div class="section-container">
+        <header class="section-header">
+          <div class="section-header__meta">
+            <span class="hud-eyebrow-text">DISPLAY CASE // COLLECTIBLES</span>
+            <h2 class="section-title" id="certificates-heading">CERTIFICATIONS &amp; MEDALS</h2>
+          </div>
+          <p class="section-lead">
+            Select any certificate or achievement proof to inspect in full resolution.
+          </p>
+        </header>
+
+        <div class="medals-grid" id="certificates-grid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CONTACT: AUTHENTIC CS2 FRIENDS & LOOKING TO CONNECT UI
+         ========================================================= -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-heading">
+      <div class="section-container">
+        <div class="cs2-friends-wrap">
+          <div class="cs2-friends-intro">
+            <span class="hud-eyebrow-text">COMMUNICATIONS // SOCIAL LOBBY</span>
+            <h2 class="section-title" id="contact-heading">CONNECT WITH CHINMAY</h2>
+            <p class="section-lead">
+              Select a channel below or click the add-friend icon in the Friends panel to email or copy my contact address.
+            </p>
+          </div>
+
+          <div class="cs2-friends-panel" role="region" aria-label="CS2 Friends Contact Panel">
+            <!-- Header Row -->
+            <div class="cs2-friends-header">
+              <div class="cs2-friends-header__left">
+                <svg class="cs2-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+                </svg>
+                <span class="cs2-friends-header__title">FRIENDS</span>
+              </div>
+              <button
+                type="button"
+                class="cs2-add-friend-btn"
+                id="open-connect-modal-btn"
+                aria-label="Connect with Chinmay"
+                title="Connect with Chinmay"
+              >
+                <svg class="cs2-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M15 12c2.7 0 4.8-2.1 4.8-4.8S17.7 2.4 15 2.4 10.2 4.5 10.2 7.2 12.3 12 15 12zm-7.5-1.5V8.1H5.1v2.4H2.7v2.4h2.4v2.4h2.4v-2.4h2.4v-2.4H7.5zm7.5 3.9c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Looking to Connect Row -->
+            <div class="cs2-friends-ltp">
+              <div class="cs2-friends-ltp__icon" aria-hidden="true">
+                <svg class="cs2-icon cs2-icon--signal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 20v-8"/>
+                  <circle cx="12" cy="10" r="2" fill="currentColor"/>
+                  <path d="M8.5 13.5a5 5 0 0 1 0-7"/>
+                  <path d="M15.5 6.5a5 5 0 0 1 0 7"/>
+                  <path d="M5.5 16.5a9 9 0 0 1 0-13"/>
+                  <path d="M18.5 3.5a9 9 0 0 1 0 13"/>
+                </svg>
+              </div>
+              <div class="cs2-friends-ltp__body">
+                <div class="cs2-friends-ltp__heading">LOOKING TO CONNECT</div>
+                <div class="cs2-friends-ltp__status">OPEN TO INTERNSHIPS &amp; OPPORTUNITIES</div>
+                <div class="cs2-friends-ltp__sub">
+                  Data Analyst Internships // Entry-Level Data Analyst Roles // AI/ML Internships
+                </div>
+              </div>
+            </div>
+
+            <!-- Toggle Status Row -->
+            <div class="cs2-friends-toggle-row">
+              <span class="cs2-pill-indicator" aria-hidden="true">
+                <span class="cs2-pill-indicator__thumb"></span>
+              </span>
+              <span class="cs2-friends-toggle-row__label">OPEN TO PROFESSIONAL COLLABORATION</span>
+            </div>
+
+            <!-- Compact Contact Channels Row -->
+            <div class="cs2-friends-channels" role="list" aria-label="Contact Channels">
+              <a
+                href="https://github.com/chinmay1126"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cs2-channel-btn"
+                role="listitem"
+                title="GitHub: github.com/chinmay1126"
+              >
+                <svg class="cs2-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/chinmay-munj-20bb47335/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cs2-channel-btn"
+                role="listitem"
+                title="LinkedIn Profile"
+              >
+                <svg class="cs2-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+
+              <a
+                href="https://www.instagram.com/chinm.4yy/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cs2-channel-btn"
+                role="listitem"
+                title="Instagram: @chinm.4yy"
+              >
+                <svg class="cs2-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+                </svg>
+                <span>Instagram</span>
+              </a>
+
+              <a
+                href="mailto:munjchinmay@gmail.com"
+                class="cs2-channel-btn cs2-channel-btn--email"
+                role="listitem"
+                title="Email: munjchinmay@gmail.com"
+              >
+                <svg class="cs2-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/>
+                </svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cs2-footer">
+    <div class="section-container cs2-footer__inner">
+      <span class="mono-label">CHINMAY MUNJ // DATA ANALYST &amp; AI/ML PORTFOLIO</span>
+      <span class="mono-label">BUILT WITH THREE.JS &amp; ORIGINAL CS2-INSPIRED UI</span>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       3D ITEM INSPECTION MODAL
+       ========================================================= -->
+  <div
+    class="inspect-modal"
+    id="item-inspect-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="inspect-modal-title"
+    hidden
+  >
+    <div class="inspect-modal__backdrop" data-close-inspect></div>
+    <div class="inspect-modal__shell">
+      <div class="inspect-modal__topbar">
+        <div class="inspect-modal__title-wrap">
+          <span class="mono-label" id="inspect-modal-category">COLLECTIBLE // 3D INSPECT</span>
+          <h2 class="inspect-modal__title" id="inspect-modal-title">Weapon Case</h2>
+        </div>
+        <button type="button" class="cs2-btn cs2-btn--ghost cs2-btn--sm" data-close-inspect>
+          CLOSE [ESC]
+        </button>
+      </div>
+
+      <div class="inspect-modal__body">
+        <div class="inspect-modal__stage">
+          <canvas id="inspect-3d-canvas" aria-label="3D Item Inspection Viewport"></canvas>
+          <div class="inspect-loading-overlay" id="inspect-loading-overlay" hidden>
+            <span class="mono-label" id="inspect-loading-text">LOADING 3D MODEL...</span>
+          </div>
+          <div class="inspect-modal__controls">
+            <span class="mono-label">DRAG TO ROTATE • SCROLL / PINCH TO ZOOM</span>
+            <button type="button" class="hud-mini-btn" id="inspect-reset-camera">RESET</button>
+          </div>
+        </div>
+
+        <aside class="inspect-modal__info">
+          <p class="inspect-modal__desc" id="inspect-modal-desc"></p>
+          <div class="inspect-modal__specs" id="inspect-modal-specs"></div>
+          <div class="inspect-modal__switcher">
+            <span class="mono-label">SWITCH COLLECTIBLE</span>
+            <div class="quick-inspect-buttons" id="modal-item-switcher"></div>
+          </div>
+          <div class="inspect-modal__cta" id="inspect-modal-cta"></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       CERTIFICATE / SCREENSHOT LIGHTBOX MODAL
+       ========================================================= -->
+  <div
+    class="lightbox-modal"
+    id="lightbox-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-title"
+    hidden
+  >
+    <div class="lightbox-modal__backdrop" data-close-lightbox></div>
+    <div class="lightbox-modal__shell">
+      <div class="lightbox-modal__topbar">
+        <div>
+          <span class="mono-label" id="lightbox-subtitle">COLLECTIBLE INSPECTION</span>
+          <h2 class="lightbox-modal__title" id="lightbox-title">Certificate</h2>
+        </div>
+        <div class="lightbox-modal__actions">
+          <button type="button" class="hud-mini-btn" id="lightbox-zoom-toggle">ZOOM 1.5× / FIT</button>
+          <button type="button" class="cs2-btn cs2-btn--ghost cs2-btn--sm" data-close-lightbox>
+            CLOSE [ESC]
+          </button>
+        </div>
+      </div>
+      <div class="lightbox-modal__stage" id="lightbox-stage">
+        <img id="lightbox-image" src="" alt="" />
+      </div>
+      <p class="lightbox-modal__desc" id="lightbox-desc"></p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       CS2 FRIEND-CODE INSPIRED CONNECT POPUP MODAL
+       ========================================================= -->
+  <div
+    class="cs2-connect-modal"
+    id="cs2-connect-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="connect-modal-title"
+    hidden
+  >
+    <div class="cs2-connect-modal__backdrop" data-close-connect></div>
+    <div class="cs2-connect-modal__dialog">
+      <div class="cs2-connect-modal__header">
+        <h2 class="cs2-connect-modal__title" id="connect-modal-title">CONNECT WITH CHINMAY</h2>
+        <p class="cs2-connect-modal__subtitle">Choose how you'd like to reach me.</p>
+      </div>
+      <div class="cs2-connect-modal__body">
+        <div class="cs2-connect-input-row">
+          <input
+            type="text"
+            class="cs2-connect-input"
+            id="connect-email-input"
+            value="munjchinmay@gmail.com"
+            readonly
+            aria-label="Chinmay Munj email address"
+          />
+          <span class="cs2-connect-check" id="connect-copy-check" aria-live="polite" title="Email ready">
+            <svg class="cs2-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </span>
+        </div>
+        <div class="cs2-connect-copy-feedback" id="connect-copy-feedback" aria-live="polite"></div>
+
+        <div class="cs2-connect-modal__actions">
+          <a href="mailto:munjchinmay@gmail.com" class="cs2-connect-action cs2-connect-action--send">
+            SEND MESSAGE
+          </a>
+          <button type="button" class="cs2-connect-action" id="copy-email-btn">
+            COPY EMAIL
+          </button>
+          <button type="button" class="cs2-connect-action" data-close-connect>
+            CANCEL
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

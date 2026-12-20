@@ -1,0 +1,481 @@
+{
+  "bundle": "Chinmay_Munj_CS2_Portfolio_Assets",
+  "included_file_count": 79,
+  "missing_source_files": [],
+  "files": [
+    {
+      "original_filename": "A-Site Guardian in Sunlit Stone.webp",
+      "packaged_path": "assets/profile/chinmay-munj-profile-photo.webp",
+      "size_bytes": 157166,
+      "sha256": "29ebff7cff3d98506a4ea89973d37c76dde2fe507292196b8844063a2318c2cb"
+    },
+    {
+      "original_filename": "Screenshot (1357).webp",
+      "packaged_path": "assets/projects/bankpulse/screenshots/01-executive-overview.webp",
+      "size_bytes": 101796,
+      "sha256": "be28693ccb981341628d42e823b2befe86555c0e34683211e62f9ececd2e180b"
+    },
+    {
+      "original_filename": "Screenshot (1358).webp",
+      "packaged_path": "assets/projects/bankpulse/screenshots/02-transaction-analysis.webp",
+      "size_bytes": 93078,
+      "sha256": "329e15540e70f9a1b2b6a6be078e220f9aac0523c7dc60c9c0349cb6df00522a"
+    },
+    {
+      "original_filename": "Screenshot (1359).webp",
+      "packaged_path": "assets/projects/bankpulse/screenshots/03-customer-analytics.webp",
+      "size_bytes": 78126,
+      "sha256": "a057eb5770c144d3bc5e87317dc5a015dbf1ff244855bfd4493d775e28a52946"
+    },
+    {
+      "original_filename": "Screenshot (1360).webp",
+      "packaged_path": "assets/projects/bankpulse/screenshots/04-geographic-channel-analysis.webp",
+      "size_bytes": 73566,
+      "sha256": "647af1268c7a5554716494a42b5f5a7cfc359c189f25aae13e07424fd0a2c443"
+    },
+    {
+      "original_filename": "Screenshot (1361).webp",
+      "packaged_path": "assets/projects/bankpulse/screenshots/05-risk-indicators.webp",
+      "size_bytes": 73922,
+      "sha256": "f7b33aa23660102d01a66353922308a8fc9cd26ad6715cf59b9f5a8719d79569"
+    },
+    {
+      "original_filename": "image(20261219-192013).webp",
+      "packaged_path": "assets/projects/fraud-detection/screenshots/01-dashboard-overview-api-offline-state.webp",
+      "size_bytes": 59830,
+      "sha256": "116f3f40fdf858c7a9645e665c416dd227f85930e3b3ea5658c603678f72aafe"
+    },
+    {
+      "original_filename": "image(20261219-192814).webp",
+      "packaged_path": "assets/projects/fraud-detection/screenshots/02-transaction-input-form.webp",
+      "size_bytes": 55200,
+      "sha256": "925f9e6274bc56f60d4cab497315c56fb49c7166b282104c4ea1d5497d762861"
+    },
+    {
+      "original_filename": "Untitled(1).ipynb",
+      "packaged_path": "assets/projects/loanify/notebook/loanify-model-notebook.ipynb",
+      "size_bytes": 818825,
+      "sha256": "eb3130589657d5b657b17f038b59a8d00e9496859de1055c76959fcaf79dddc3"
+    },
+    {
+      "original_filename": "image(20261219-193324).webp",
+      "packaged_path": "assets/projects/loanify/screenshots/model-evaluation-output.webp",
+      "size_bytes": 81818,
+      "sha256": "03ab37949f26519c10da05efe88e09dea7dc61a91f0358a7af04cf4533151b29"
+    },
+    {
+      "original_filename": "image(20261219-193303).webp",
+      "packaged_path": "assets/projects/bookshelf/screenshots/bookshelf-homepage.webp",
+      "size_bytes": 54366,
+      "sha256": "9cc10dfa16f9613268fe080befdc05dbbd1362ae09eb0ed9126192da2f068d6f"
+    },
+    {
+      "original_filename": "1790576475632.webp",
+      "packaged_path": "assets/certificates/ecsoc-2026-certificate-of-excellence-top-20.webp",
+      "size_bytes": 121326,
+      "sha256": "721f0b96f4ca295e08c2877ee4540d8e31d6222e0ea15fe486837febf364adb0"
+    },
+    {
+      "original_filename": "1782491077266.webp",
+      "packaged_path": "assets/certificates/nsoc-2026-certificate-of-excellence-rank-7.webp",
+      "size_bytes": 63498,
+      "sha256": "3b876269ad1d405c628e63ad42e00de536b001796b9aab17cc697e9e0e480d02"
+    },
+    {
+      "original_filename": "1775369318428.webp",
+      "packaged_path": "assets/certificates/ecwoc-2026-certificate-of-participation.webp",
+      "size_bytes": 86106,
+      "sha256": "3ee5cdd3d581fdd6173615de51f2d9fb5b16a4f5e46365e796c7caefa82502c3"
+    },
+    {
+      "original_filename": "1782491075846.webp",
+      "packaged_path": "assets/achievements/nsoc-2026-leaderboard-rank-7-proof.webp",
+      "size_bytes": 12200,
+      "sha256": "f18d808ad2b8327bbe01a978c215cb23f93b5af5dcab5a34e36abb725ca7cacb"
+    },
+    {
+      "original_filename": "CS2-main-menu-968x544.webp",
+      "packaged_path": "assets/cs2-references/ui/main-menu-agent-showcase-01.webp",
+      "size_bytes": 58292,
+      "sha256": "0cce3c7881b2d4d5d209c75d47f5e537fc394f3481b2af6f89b36516bda3acdc"
+    },
+    {
+      "original_filename": "some-screenshots-of-the-new-cs2-menus-imgur-album-in-v0-zax1qccm2vqb1.webp",
+      "packaged_path": "assets/cs2-references/ui/main-menu-agent-showcase-02.webp",
+      "size_bytes": 80508,
+      "sha256": "b545948f95ee1874c7275bbc5573b29feab35093bf1c6f684de151139057f19a"
+    },
+    {
+      "original_filename": "inventory-icons-have-been-updated-in-cs2-v0-jj9vo9it1vqb1.webp",
+      "packaged_path": "assets/cs2-references/ui/inventory-loadout-grid.webp",
+      "size_bytes": 96868,
+      "sha256": "8f32879267540b12d7b105f8dcfb775192c9f265187fdfdb4927ccca98dcbc19"
+    },
+    {
+      "original_filename": "New CS2 update adds Train to Active Duty map pool.webp",
+      "packaged_path": "assets/cs2-references/items/buy-menu/cs2-buy-menu-reference.webp",
+      "size_bytes": 23918,
+      "sha256": "df2221b887cc97222bae8470053fa34b1ffd70671de0b66ef6697b92d4bbdf20"
+    },
+    {
+      "original_filename": "Counter Strike.webp",
+      "packaged_path": "assets/cs2-references/scoreboard/scoreboard-reference-01.webp",
+      "size_bytes": 55822,
+      "sha256": "3c2f074ba56347e45f9b6c2fa18e3f6549e77ec44fec6105b0cd4855cf596fa9"
+    },
+    {
+      "original_filename": "download (2).webp",
+      "packaged_path": "assets/cs2-references/scoreboard/scoreboard-reference-02.webp",
+      "size_bytes": 42026,
+      "sha256": "08046c430c145502803d838ebdf2e53e64b11415fcd251017e8f2c2200cc7c76"
+    },
+    {
+      "original_filename": "download (3).webp",
+      "packaged_path": "assets/cs2-references/scoreboard/scoreboard-reference-03.webp",
+      "size_bytes": 41624,
+      "sha256": "18be2f6e6e296baae0ad340afca42932401207ba569cdc645606ba589014056b"
+    },
+    {
+      "original_filename": "resim_2021-09-18_222926.webp",
+      "packaged_path": "assets/cs2-references/agents/agent-reference-01.webp",
+      "size_bytes": 32840,
+      "sha256": "917a83b02bd33455c8f3afde048d80de4360443110a0296418a3bb4ae7443457"
+    },
+    {
+      "original_filename": "[Top 10] CSGO Best CT Agents - Who To Choose.webp",
+      "packaged_path": "assets/cs2-references/agents/agent-reference-02.webp",
+      "size_bytes": 10808,
+      "sha256": "c25d3127c631dd92764f7167b9198754582e80416f12cf2ca60d5247c9582dea"
+    },
+    {
+      "original_filename": "cs2 (1).webp",
+      "packaged_path": "assets/cs2-references/agents/agent-reference-03.webp",
+      "size_bytes": 53092,
+      "sha256": "95475aa10937c2ab8bbb36aaad14a6ffe48aea16bdc239893c7534453f9e88a2"
+    },
+    {
+      "original_filename": "cs2.webp",
+      "packaged_path": "assets/cs2-references/agents/agent-reference-04.webp",
+      "size_bytes": 80472,
+      "sha256": "7de5cdbfe22297b5d6de0cd050350c7753ba0af4e913bf723c843b5a0d1b0db8"
+    },
+    {
+      "original_filename": "4K Mirage CS2 Wallpaper.webp",
+      "packaged_path": "assets/cs2-references/maps/mirage-a-site-environment.webp",
+      "size_bytes": 35564,
+      "sha256": "a569ed8ee1a3a78b80dc551e828330b670e6ddc73a7f8bf7536c36e56df29014"
+    },
+    {
+      "original_filename": "CS2_ Nuke - Fuel Storage Area.webp",
+      "packaged_path": "assets/cs2-references/maps/nuke-fuel-storage-area.webp",
+      "size_bytes": 44676,
+      "sha256": "690f91a40cf777d0562ddae327b05027d25ebeea03ac028c6a5bac73bdf83e7c"
+    },
+    {
+      "original_filename": "Valve заменила Overpass на Dust2 в соревновательном маппуле CS2.webp",
+      "packaged_path": "assets/cs2-references/maps/dust2-map-environment-reference.webp",
+      "size_bytes": 34510,
+      "sha256": "0fd7ea1820b593829309e9cb97d783ad2931795cf29b1bb9bc3ce99906f5eb7d"
+    },
+    {
+      "original_filename": "Counter-Strike 2 Italy.webp",
+      "packaged_path": "assets/cs2-references/maps/italy-map-environment.webp",
+      "size_bytes": 42898,
+      "sha256": "7178ae986282bd49b13acc1d0f69294989eca80477bf44b905880bcf262a7b28"
+    },
+    {
+      "original_filename": "CS2 Pros Split on Anubis Return as Train Removed___.webp",
+      "packaged_path": "assets/cs2-references/maps/anubis-map-pool-reference.webp",
+      "size_bytes": 42498,
+      "sha256": "82832a139284f65ca6b88cc12dcb559261547180547709126ca4204fbcab7ece"
+    },
+    {
+      "original_filename": "Nuke Cs2.webp",
+      "packaged_path": "assets/cs2-references/maps/nuke-map-environment.webp",
+      "size_bytes": 31218,
+      "sha256": "350010e659de8b94cdb94a1303ea7438d8b1d06e4b51fd26ace15d02678d4059"
+    },
+    {
+      "original_filename": "Mirage cs 2 go.webp",
+      "packaged_path": "assets/cs2-references/maps/mirage-map-environment.webp",
+      "size_bytes": 44374,
+      "sha256": "dc01b735409594d6dca7e7a91401d569467918a00af44808309850b2f7e82a76"
+    },
+    {
+      "original_filename": "CS2 testers are calling for an open beta, here&#039;s why - Win_gg.webp",
+      "packaged_path": "assets/cs2-references/maps/map-pool-reference.webp",
+      "size_bytes": 38982,
+      "sha256": "484c9f539f216b65e01a3413f0f23f932bccab781a4d0ffbefa9a8a78215c045"
+    },
+    {
+      "original_filename": "Jkommando prism + gloves autumn.webp",
+      "packaged_path": "assets/cs2-references/inspection/first-person-knife-inspection-01.webp",
+      "size_bytes": 32540,
+      "sha256": "d8a1d53239e47614da6da878527d107916436c750ecc38db3143339e8fd774a7"
+    },
+    {
+      "original_filename": "921408405019261357.webp",
+      "packaged_path": "assets/cs2-references/inspection/first-person-knife-inspection-02.webp",
+      "size_bytes": 59528,
+      "sha256": "b36d07ad073a978105132f12847eeeee655c05559b6f48a54cb66420a9e906ff"
+    },
+    {
+      "original_filename": "Cs2 Knife & Glove Combo.webp",
+      "packaged_path": "assets/cs2-references/inspection/first-person-knife-glove-inspection.webp",
+      "size_bytes": 56846,
+      "sha256": "e1b2ef2e4f3537f47ee8bf0dca789972be30006a89f546cca544a65babfd005b"
+    },
+    {
+      "original_filename": "[Top 10] Best CSGO Cases To Open.webp",
+      "packaged_path": "assets/cs2-references/items/weapon-cases/weapon-case-reference-01.webp",
+      "size_bytes": 4002,
+      "sha256": "481cb8766b1e12427f1b8297436493228108b715bad8b533c8e717de03f24450"
+    },
+    {
+      "original_filename": "Comment obtenir des caisses CS2 et des skins dans CS2.webp",
+      "packaged_path": "assets/cs2-references/items/weapon-cases/weapon-case-reference-02.webp",
+      "size_bytes": 16346,
+      "sha256": "f5fe8b96fd0694d79809a0170cc1e66138b4c2365e5d07869f07ef8d0a6b3940"
+    },
+    {
+      "original_filename": "CS2 Case Opening_ Should You Stick with the Official Route or Explore Third-Party Sites_.webp",
+      "packaged_path": "assets/cs2-references/items/weapon-cases/weapon-case-reference-03.webp",
+      "size_bytes": 19046,
+      "sha256": "2dbba75a82bf5552709fdde9fc81b5c6d99fec9040f7a520309072b9bf634959"
+    },
+    {
+      "original_filename": "1028931846136280822.webp",
+      "packaged_path": "assets/cs2-references/items/grenades/frag-grenade-reference.webp",
+      "size_bytes": 39712,
+      "sha256": "d144e46f81fc30fc35ee7f7d162fd6aa670228cc3bb191f2f6f47253f71c4fb9"
+    },
+    {
+      "original_filename": "Karambit knife blue gem.webp",
+      "packaged_path": "assets/cs2-references/items/knives/karambit-blue-gem-reference.webp",
+      "size_bytes": 14392,
+      "sha256": "f342cbf286c56d3636efe06f81381b057b6854953780e2c4ff487ff467101ad1"
+    },
+    {
+      "original_filename": "1118511257439893605.webp",
+      "packaged_path": "assets/cs2-references/items/knives/karambit-reference-02.webp",
+      "size_bytes": 6494,
+      "sha256": "fbb4d181a88ffbc4a225d867641bad6f2ae6b8ebb76817ddf08f34ca4222c038"
+    },
+    {
+      "original_filename": "1071997517542808649.webp",
+      "packaged_path": "assets/cs2-references/items/knives/knife-reference-03.webp",
+      "size_bytes": 7388,
+      "sha256": "9a83dc0e36c14634051a4d13836d78918f89e84d22ed43c03a673b08860eed12"
+    },
+    {
+      "original_filename": "736690451521131384.webp",
+      "packaged_path": "assets/cs2-references/items/knives/karambit-reference-04.webp",
+      "size_bytes": 6746,
+      "sha256": "f8a57bbdf2ca707ab9641ec9ed0607f0d1890437335e77d4612559398e81e715"
+    },
+    {
+      "original_filename": "Karambit Cémenté _ Informations sur le skin Cémenté de CS GO - CSGO Skins.webp",
+      "packaged_path": "assets/cs2-references/items/knives/karambit-cemented-reference.webp",
+      "size_bytes": 6918,
+      "sha256": "da8d3dbf3e9debf2212886a1182c5bea6b266cf112f521ddc33381ce36186d51"
+    },
+    {
+      "original_filename": "599963981597701650.webp",
+      "packaged_path": "assets/cs2-references/items/gloves/gloves-reference-01.webp",
+      "size_bytes": 22238,
+      "sha256": "9c3bd46cdd54a9494034f74f61047a77c2909987ed6b76246121599a4cf75bcc"
+    },
+    {
+      "original_filename": "CS2 Gloves - All CS2 & CS_GO Glove Skins, Prices (1).webp",
+      "packaged_path": "assets/cs2-references/items/gloves/gloves-reference-02.webp",
+      "size_bytes": 21548,
+      "sha256": "8ae95920e8b640dc0a528578ed9bc22f8df838af294e00c1fb2da473852d10d9"
+    },
+    {
+      "original_filename": "Purple glove dilemma – Ultra Violent, Violet Beadwork or save for Pandora’s Box_.webp",
+      "packaged_path": "assets/cs2-references/items/gloves/gloves-reference-03.webp",
+      "size_bytes": 10346,
+      "sha256": "e3ff6228a5fcc08c8751c1ceee5fe53bbb218f9404a6737dbc947f83a845c5c0"
+    },
+    {
+      "original_filename": "CS2 Gloves - All CS2 & CS_GO Glove Skins, Prices.webp",
+      "packaged_path": "assets/cs2-references/items/gloves/gloves-reference-04.webp",
+      "size_bytes": 24688,
+      "sha256": "4793d2d3136a0c6bad0c70b74d2d525da7d29a01437d6ecd91500085760524f3"
+    },
+    {
+      "original_filename": "Sport Gloves Vice - CS2 Price, Float, Inspect (CS_GO).webp",
+      "packaged_path": "assets/cs2-references/items/gloves/gloves-reference-05.webp",
+      "size_bytes": 27026,
+      "sha256": "0f639df4f2500775c8f9d95997e89c41ad04e317d9a3f7f00c884e71f6c291d5"
+    },
+    {
+      "original_filename": "Crown Cs2 Counter Strike Go Sticker.webp",
+      "packaged_path": "assets/cs2-references/items/stickers/sticker-crown-skull.webp",
+      "size_bytes": 53048,
+      "sha256": "0f3f1d068ffce3f4260cef27b4806a5b08a680379a3228167fd64272fd71bfd6"
+    },
+    {
+      "original_filename": "1135470124843480994.webp",
+      "packaged_path": "assets/cs2-references/items/stickers/sticker-reference-02.webp",
+      "size_bytes": 11174,
+      "sha256": "c01541b4f8f8c320536bc2aedec66887af753a2f86a505cdab68f2afdf698d81"
+    },
+    {
+      "original_filename": "Titan Holo Katowice 2014 CSGO Sticker.webp",
+      "packaged_path": "assets/cs2-references/items/stickers/titan-holo-katowice-2014.webp",
+      "size_bytes": 32536,
+      "sha256": "1317543c65fb79def70809dbf938d25b33eaa0e7dbaeeb3901bd033b763d8184"
+    },
+    {
+      "original_filename": "sticker wallpaper 4k _ _iBUYPOWER Holographic Sticker_ Sticker for Sale by muisemike.webp",
+      "packaged_path": "assets/cs2-references/items/stickers/ibuypower-holo-katowice-2014.webp",
+      "size_bytes": 26002,
+      "sha256": "d7728e97e4c5334fdeb0b73a35c12ca95515cfeae112d31843074a9defded249"
+    },
+    {
+      "original_filename": "Cs_Go Thuglife Chicken Magnet.webp",
+      "packaged_path": "assets/cs2-references/items/stickers/chicken-sticker-reference.webp",
+      "size_bytes": 12020,
+      "sha256": "9575dc4e9e5df267679a5e724eed621b4a03d7cb3f571fa7a6eaad43672a6af2"
+    },
+    {
+      "original_filename": "666462444901318643.webp",
+      "packaged_path": "assets/cs2-references/items/stickers/sticker-reference-06.webp",
+      "size_bytes": 10624,
+      "sha256": "9fb5c28d52dee197e49cbc2d0af8e1963f9b29f659c5b4812c292efce0a9a4a4"
+    },
+    {
+      "original_filename": "Counter Strike Gold Nova 2 Rank Icon Sticker.webp",
+      "packaged_path": "assets/cs2-references/items/medals-badges/rank-icon-reference.webp",
+      "size_bytes": 14912,
+      "sha256": "216f3f6bb244dddb4ae988c6cfcf8f52bd9b4c4e33daf08ec7150bbeafc994c7"
+    },
+    {
+      "original_filename": "counter strike CAChE.webp",
+      "packaged_path": "assets/cs2-references/items/medals-badges/cache-badge-reference.webp",
+      "size_bytes": 70586,
+      "sha256": "37a072ce44a8515cc3c7d395c11d6147cd0409a24b6b22fc0f17d862da6f2da6"
+    },
+    {
+      "original_filename": "CS GO Competition Badge.webp",
+      "packaged_path": "assets/cs2-references/items/medals-badges/competition-badge-reference.webp",
+      "size_bytes": 47384,
+      "sha256": "29b4c39038e9b0baca9b0b096fbf6b221fc2cf676ef190fb08fccc91d44f5d5f"
+    },
+    {
+      "original_filename": "HOW TO GET MEDALS IN CSGO Part 1.webp",
+      "packaged_path": "assets/cs2-references/items/medals-badges/medal-reference.webp",
+      "size_bytes": 24550,
+      "sha256": "bf186b274cf8aeba3b5d5d6084d2a6e4ec56af6f3b817d47e38313359bd79592"
+    },
+    {
+      "original_filename": "CS2 Bomb Timer Guide_ Defusing and Playing the___.webp",
+      "packaged_path": "assets/cs2-references/items/defuse-kit/defuse-kit-site-reference.webp",
+      "size_bytes": 8300,
+      "sha256": "a8d88a7ae3d153d07d9e54c829c92d16b8cc6178d56a2881418dea2c3a986ef3"
+    },
+    {
+      "original_filename": "Defuse Kit by Jörn Heidrath update.webp",
+      "packaged_path": "assets/cs2-references/items/defuse-kit/defuse-kit-model-reference.webp",
+      "size_bytes": 5972,
+      "sha256": "3fd65e3456d1982622d9ae52e48469c5e0a3ea13cd20fa008f8d8117aac28687"
+    },
+    {
+      "original_filename": "Best CS2 Bomb Sticker Crafts – C4 Crafts.webp",
+      "packaged_path": "assets/cs2-references/items/c4-device/c4-device-reference-01.webp",
+      "size_bytes": 21572,
+      "sha256": "d26fce0603bb652f6ba31abad54b5f9e1cea13f3faa3ace4d484dba3ccbed2a2"
+    },
+    {
+      "original_filename": "Hear the world’s sounds.webp",
+      "packaged_path": "assets/cs2-references/items/c4-device/c4-device-reference-02.webp",
+      "size_bytes": 31502,
+      "sha256": "802e1554082a28ef12dfb6426b98bc846168fd7b9468deb5b04deb0f8955a1e5"
+    },
+    {
+      "original_filename": "Red AWP Skins That Stand Out in Any CS2 Loadout.webp",
+      "packaged_path": "assets/cs2-references/items/awp/awp-reference-01.webp",
+      "size_bytes": 29424,
+      "sha256": "99222cdd7c695b0599c9665e0c2ec3ec824c66eeb89889b7b9de690569ab7238"
+    },
+    {
+      "original_filename": "cs AWP _ Printstream.webp",
+      "packaged_path": "assets/cs2-references/items/awp/awp-reference-02.webp",
+      "size_bytes": 8012,
+      "sha256": "7e58128fbb9bcdc2aba8256613689d51783c1c93e75c34bf17f7bf757b15d41c"
+    },
+    {
+      "original_filename": "Топ-7 лучших розовых скинов в CS2 для твоего инвентаря.webp",
+      "packaged_path": "assets/cs2-references/items/pistols/pistol-reference-01.webp",
+      "size_bytes": 15144,
+      "sha256": "967a5b6784042363d1a6132628fb7d559cc95a61f5fcff94044745f0efefcbd0"
+    },
+    {
+      "original_filename": "732609064425023485.webp",
+      "packaged_path": "assets/cs2-references/items/pistols/pistol-reference-02.webp",
+      "size_bytes": 18716,
+      "sha256": "e79598aee9e53adaec5967e3463869aecd26171d9016895a5fc18782d5779cd8"
+    },
+    {
+      "original_filename": "554927985342212042.webp",
+      "packaged_path": "assets/cs2-references/items/pistols/pistol-reference-03.webp",
+      "size_bytes": 21370,
+      "sha256": "a558be901e63ca7ba6a0a4705ad80559f67db3c2208eab56ccff61cc5748779b"
+    },
+    {
+      "original_filename": "1102748658741167461.webp",
+      "packaged_path": "assets/cs2-references/items/ak47/ak47-reference-01.webp",
+      "size_bytes": 10778,
+      "sha256": "b909a0798acacc1899f7ad018b823d087bed840b8dc76156f2587787b9ca1c6e"
+    },
+    {
+      "original_filename": "Ak tilting.webp",
+      "packaged_path": "assets/cs2-references/items/ak47/ak47-inspection-reference.webp",
+      "size_bytes": 7390,
+      "sha256": "45bbe215f3a26ef78fc9209ecf70d243264aefb0fe56a6da54500d80b96f055c"
+    },
+    {
+      "original_filename": "The Most Expensive Skins Ever in Counter-Strike 2___.webp",
+      "packaged_path": "assets/cs2-references/items/ak47/ak47-skin-reference-03.webp",
+      "size_bytes": 6082,
+      "sha256": "0d86d6a12beb3404ad9afa877b9231702d9d1341e5bc267c34fab79475ba2238"
+    },
+    {
+      "original_filename": "The Best Skins From the Kilowatt Case in CS2.webp",
+      "packaged_path": "assets/cs2-references/items/ak47/ak47-skin-reference-04.webp",
+      "size_bytes": 14230,
+      "sha256": "46219b152168c5f1489599770be1fafe4a4894dc7de917358616eacdd4695a6c"
+    },
+    {
+      "original_filename": "neo noir m4.webp",
+      "packaged_path": "assets/cs2-references/items/m4a4/m4a4-neo-noir-reference.webp",
+      "size_bytes": 16658,
+      "sha256": "932c8b9ae1e0f858853771bb5c09424d8dce537883f18a12e0fd8c1dacc8420b"
+    },
+    {
+      "original_filename": "OIP (1).webp",
+      "packaged_path": "assets/cs2-references/items/m4a1-s/m4a1-s-reference-01.webp",
+      "size_bytes": 3046,
+      "sha256": "3eb0fb112560b109c0e5413d5992d14844623fb6409369444437394df68c3454"
+    },
+    {
+      "original_filename": "playside.webp",
+      "packaged_path": "assets/cs2-references/items/m4a1-s/m4a1-s-reference-02.webp",
+      "size_bytes": 35254,
+      "sha256": "65bbc9be2b2dbc2e841f7c9a81e531a835cf477104734e1f2b9ebf4aa8074e3a"
+    },
+    {
+      "original_filename": "OIP.webp",
+      "packaged_path": "assets/cs2-references/items/m4a1-s/m4a1-s-reference-03.webp",
+      "size_bytes": 5270,
+      "sha256": "b4e61b10362fc2805249ac4029ace3bbd805360531d87fca8c3aca9dd71ab026"
+    },
+    {
+      "original_filename": "Lock Me Up (Sullivan King) Music Kit - CS2 Skins.webp",
+      "packaged_path": "assets/cs2-references/items/music-kit-reference/music-kit-visual-reference-only.webp",
+      "size_bytes": 6994,
+      "sha256": "a90ad14fd232a3d2c9c4bb469a90f47178d1c9d426417af2382200bc0b3e88ac"
+    }
+  ]
+}

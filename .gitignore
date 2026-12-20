@@ -1,0 +1,19 @@
+# Duplicate raw model archives & removed Weapon Case
+c4-bomb-cs2/
+csgo-case/
+defuse-defuse-kit-model-cs2/
+karambit-knife-freehand/
+medal-cs2-csgo-coin/
+sas-cs2-agent-model-blue/
+assets/models/weapon-case/
+
+# Temporary root source files & local diagnostic page
+BEGGIN’🔥(CS2 Montage)_1080p60.mp4
+callouts_mirage.webp
+download.png
+Screenshot (1411).png
+debug-models.html
+
+# OS / Editor
+.DS_Store
+Thumbs.db
